@@ -33,3 +33,13 @@ A useful experiment should be easy to reproduce and easy to discard:
 5. Remove the branch after the experiment has been merged or abandoned.
 
 Do not store tokens, passwords, or personal data in test files.
+
+## GitHub workflow practice ideas
+
+Use this sandbox to practice the full collaboration loop without touching production repositories:
+
+1. Open an issue with a clear problem statement and acceptance criteria.
+2. Create a branch whose name reflects the issue.
+3. Make a focused change and include a concise test or verification note.
+4. Open a pull request and review the diff as another contributor would.
+5. Merge only after the change and its documentation agree, then close the issue.
