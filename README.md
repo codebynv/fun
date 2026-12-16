@@ -43,3 +43,7 @@ Use this sandbox to practice the full collaboration loop without touching produc
 3. Make a focused change and include a concise test or verification note.
 4. Open a pull request and review the diff as another contributor would.
 5. Merge only after the change and its documentation agree, then close the issue.
+
+## Practice session notes
+
+After trying a language feature or tool, save a minimal example, the output you observed, and one sentence describing the key idea. Prefer small examples that can be rerun independently over large snippets without context.
