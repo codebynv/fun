@@ -51,3 +51,7 @@ After trying a language feature or tool, save a minimal example, the output you 
 ## Pull request review practice
 
 Use a small practice pull request to review naming, scope, documentation, and unintended file changes. Leave actionable comments tied to specific lines, update the branch in response, and confirm the final diff before merging.
+
+## Pull request review practice
+
+Use a small practice pull request to review naming, scope, documentation, and unintended file changes. Leave actionable comments tied to specific lines, update the branch in response, and confirm the final diff before merging.
