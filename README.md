@@ -47,3 +47,7 @@ Use this sandbox to practice the full collaboration loop without touching produc
 ## Practice session notes
 
 After trying a language feature or tool, save a minimal example, the output you observed, and one sentence describing the key idea. Prefer small examples that can be rerun independently over large snippets without context.
+
+## Pull request review practice
+
+Use a small practice pull request to review naming, scope, documentation, and unintended file changes. Leave actionable comments tied to specific lines, update the branch in response, and confirm the final diff before merging.
