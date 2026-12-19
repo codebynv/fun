@@ -59,3 +59,14 @@ Use a small practice pull request to review naming, scope, documentation, and un
 ## Issue acceptance criteria practice
 
 Write practice issues with a clear problem statement, reproducible steps, expected behavior, and scope boundaries. Keep acceptance criteria observable so a contributor can tell when the issue is resolved without guessing at the author's intent.
+
+## Issue triage exercise
+
+Use practice issues to build a consistent triage habit:
+
+1. Rewrite the report as an observable problem rather than a proposed solution.
+2. Add the smallest reproducible example or sequence of steps.
+3. Label the expected result and the actual result separately.
+4. Note environment details that could affect reproduction.
+5. Split unrelated problems into separate issues and link them when they share context.
+6. Close the issue only after its stated acceptance conditions have been checked.
