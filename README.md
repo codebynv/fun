@@ -70,3 +70,14 @@ Use practice issues to build a consistent triage habit:
 4. Note environment details that could affect reproduction.
 5. Split unrelated problems into separate issues and link them when they share context.
 6. Close the issue only after its stated acceptance conditions have been checked.
+
+## Release tagging practice
+
+Use this sandbox to rehearse lightweight release management:
+
+1. Choose a small, reviewed change that represents a useful checkpoint.
+2. Confirm the working tree is clean and the intended commit is present.
+3. Create an annotated tag with a concise version and release description.
+4. Inspect the tag target to ensure it points to the expected commit.
+5. Practice listing and deleting a test tag before using tags in a real project.
+6. Keep release notes focused on user-visible changes and known limitations.
