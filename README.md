@@ -81,3 +81,14 @@ Use this sandbox to rehearse lightweight release management:
 4. Inspect the tag target to ensure it points to the expected commit.
 5. Practice listing and deleting a test tag before using tags in a real project.
 6. Keep release notes focused on user-visible changes and known limitations.
+
+## Git stash practice
+
+Use a disposable change to learn how to pause and resume work safely:
+
+1. Modify a tracked file and inspect the working tree.
+2. Save the change with a descriptive stash message.
+3. Switch branches and confirm the unrelated branch remains clean.
+4. Return to the original branch and inspect the available stash entries.
+5. Apply the intended stash and review the restored diff.
+6. Drop the stash only after confirming the changes are safely restored or committed.
