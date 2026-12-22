@@ -92,3 +92,8 @@ Use a disposable change to learn how to pause and resume work safely:
 4. Return to the original branch and inspect the available stash entries.
 5. Apply the intended stash and review the restored diff.
 6. Drop the stash only after confirming the changes are safely restored or committed.
+
+
+## Git Cherry-Pick Practice
+
+Use a disposable branch to practice `git cherry-pick` with one isolated commit. Inspect the target branch first, resolve any conflict deliberately, and verify the resulting commit and diff. If the pick is no longer needed, stop and document the recovery path instead of stacking unrelated changes.
