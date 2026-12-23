@@ -97,3 +97,8 @@ Use a disposable change to learn how to pause and resume work safely:
 ## Git Cherry-Pick Practice
 
 Use a disposable branch to practice `git cherry-pick` with one isolated commit. Inspect the target branch first, resolve any conflict deliberately, and verify the resulting commit and diff. If the pick is no longer needed, stop and document the recovery path instead of stacking unrelated changes.
+
+
+## Conventional Commit Message Practice
+
+Write commit messages that state the change clearly and use a consistent type such as `feat`, `fix`, `docs`, or `test`. Keep the subject concise and describe the reason in the body when the change is not self-explanatory. Avoid bundling unrelated work into one commit.
