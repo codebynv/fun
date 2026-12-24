@@ -102,3 +102,8 @@ Use a disposable branch to practice `git cherry-pick` with one isolated commit. 
 ## Conventional Commit Message Practice
 
 Write commit messages that state the change clearly and use a consistent type such as `feat`, `fix`, `docs`, or `test`. Keep the subject concise and describe the reason in the body when the change is not self-explanatory. Avoid bundling unrelated work into one commit.
+
+
+## Pull Request Review Checklist
+
+Review each pull request for a clear purpose, focused changes, readable naming, and appropriate error handling. Check edge cases and tests relevant to the change, and confirm that documentation is updated when behavior or setup changes. Leave actionable comments that explain the risk and a suggested direction.
