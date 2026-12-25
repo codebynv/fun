@@ -107,3 +107,8 @@ Write commit messages that state the change clearly and use a consistent type su
 ## Pull Request Review Checklist
 
 Review each pull request for a clear purpose, focused changes, readable naming, and appropriate error handling. Check edge cases and tests relevant to the change, and confirm that documentation is updated when behavior or setup changes. Leave actionable comments that explain the risk and a suggested direction.
+
+
+## Git Stash Inspection and Recovery
+
+Before applying a stash, inspect its summary and diff to confirm it contains the intended work. Prefer `git stash apply` when you want to keep the stash until the result is checked; drop it only after confirming the changes are safely restored. Use a descriptive stash message when saving multiple work-in-progress changes.
