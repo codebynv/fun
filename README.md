@@ -112,3 +112,8 @@ Review each pull request for a clear purpose, focused changes, readable naming, 
 ## Git Stash Inspection and Recovery
 
 Before applying a stash, inspect its summary and diff to confirm it contains the intended work. Prefer `git stash apply` when you want to keep the stash until the result is checked; drop it only after confirming the changes are safely restored. Use a descriptive stash message when saving multiple work-in-progress changes.
+
+
+## Stash Branch Workflow
+
+When a saved change needs a separate review, use `git stash branch` to create a branch from the stash's original base and apply the saved work there. Verify the restored diff before continuing, then confirm the stash lifecycle so the same changes are not accidentally applied twice.
