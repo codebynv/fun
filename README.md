@@ -117,3 +117,8 @@ Before applying a stash, inspect its summary and diff to confirm it contains the
 ## Stash Branch Workflow
 
 When a saved change needs a separate review, use `git stash branch` to create a branch from the stash's original base and apply the saved work there. Verify the restored diff before continuing, then confirm the stash lifecycle so the same changes are not accidentally applied twice.
+
+
+## Merge Versus Rebase Practice
+
+Compare merge and rebase using a disposable branch so their history effects are visible. A merge preserves the branch relationship with a merge commit, while rebase replays commits onto a new base and changes their identifiers. Choose based on the team's history policy, and avoid rebasing shared commits without coordination.
