@@ -122,3 +122,8 @@ When a saved change needs a separate review, use `git stash branch` to create a 
 ## Merge Versus Rebase Practice
 
 Compare merge and rebase using a disposable branch so their history effects are visible. A merge preserves the branch relationship with a merge commit, while rebase replays commits onto a new base and changes their identifiers. Choose based on the team's history policy, and avoid rebasing shared commits without coordination.
+
+
+## Signed Commit Verification
+
+When a repository uses commit signing, verify that the local signing setup is configured before creating a signed commit. Check the signature status in the hosting platform and understand the difference between a valid signature and a verified identity. Follow the repository policy for unsigned commits rather than assuming every project requires signing.
