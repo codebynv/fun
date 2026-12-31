@@ -132,3 +132,8 @@ When a repository uses commit signing, verify that the local signing setup is co
 ## Pull Request Template Practice
 
 Create a lightweight pull request template that prompts contributors to explain the change, motivation, validation performed, and any follow-up risks. Keep the prompts short enough that they encourage useful context rather than boilerplate. Review whether the template helps reviewers understand the scope before inspecting the diff.
+
+
+## Git Hooks in a Shared Workflow
+
+Use repository hooks to automate lightweight checks such as formatting or commit-message validation, but document how contributors install and run them. Keep hooks fast and deterministic, and do not make local hooks the only enforcement for critical checks. Put required validation in the shared CI workflow as well.
