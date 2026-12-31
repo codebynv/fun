@@ -127,3 +127,8 @@ Compare merge and rebase using a disposable branch so their history effects are 
 ## Signed Commit Verification
 
 When a repository uses commit signing, verify that the local signing setup is configured before creating a signed commit. Check the signature status in the hosting platform and understand the difference between a valid signature and a verified identity. Follow the repository policy for unsigned commits rather than assuming every project requires signing.
+
+
+## Pull Request Template Practice
+
+Create a lightweight pull request template that prompts contributors to explain the change, motivation, validation performed, and any follow-up risks. Keep the prompts short enough that they encourage useful context rather than boilerplate. Review whether the template helps reviewers understand the scope before inspecting the diff.
