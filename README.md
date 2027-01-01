@@ -137,3 +137,8 @@ Create a lightweight pull request template that prompts contributors to explain 
 ## Git Hooks in a Shared Workflow
 
 Use repository hooks to automate lightweight checks such as formatting or commit-message validation, but document how contributors install and run them. Keep hooks fast and deterministic, and do not make local hooks the only enforcement for critical checks. Put required validation in the shared CI workflow as well.
+
+
+## Bisecting a Regression with a Test Script
+
+When a regression can be reproduced automatically, use a small test script as the `git bisect run` command. Make the script return zero only when the tested revision is good, a documented non-zero code when it is bad, and the designated skip code when it cannot run. Keep setup deterministic so the result reflects the code change rather than environment drift.
